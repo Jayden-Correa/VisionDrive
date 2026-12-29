@@ -1,0 +1,7 @@
+numpy
+opencv-python
+matplotlib
+ultralytics
+lapx
+PyYAML
+ipython
