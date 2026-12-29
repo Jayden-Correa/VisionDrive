@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Generated videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Downloaded model weights
+*.pt
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
